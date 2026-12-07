@@ -3,9 +3,9 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "app.vercel.examcuy.twa",
+      "package_name": "com.examcuy.app",
       "sha256_cert_fingerprints": [
-        "78:BF:50:DA:E9:DB:79:45:85:05:9F:5F:5A:6A:B6:B0:B8:6A:8A:02:49:A8:97:1E:3D:2B:FC:35:EA:18:0B:80"
+        "F5:5D:12:BB:A2:F3:16:67:2B:7B:50:16:A4:3E:E1:50:2F:FB:79:8F:AE:DA:28:C9:DC:52:97:BB:1C:B5:4E:7C"
       ]
     }
   }
