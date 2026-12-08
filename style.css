@@ -36,13 +36,17 @@
     -webkit-tap-highlight-color: transparent;
   }
 
-  html, body {
+  html {
     margin: 0;
     padding: 0;
     width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
     overscroll-behavior-y: contain;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
     background: var(--bg-outer);
     color: var(--text-main);
     font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -61,8 +65,7 @@
     position: relative;
     display: flex;
     flex-direction: column;
-    overflow-x: hidden;
-    overscroll-behavior-y: contain;
+    overflow-x: clip;
     box-shadow: 0 0 36px rgba(15, 23, 42, 0.08);
   }
 
@@ -719,7 +722,7 @@
   .quiz-body {
     flex: 1;
     padding: 16px;
-    padding-bottom: 92px;
+    padding-bottom: 112px;
   }
 
   .stimulus-box {
